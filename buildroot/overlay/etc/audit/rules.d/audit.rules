@@ -1,0 +1,11 @@
+# Удалить все текущие правила
+-D
+
+# Следить за изменением файла конфигурации WireGuard
+-w /etc/wireguard/wg0.conf -p wa -k wg_config_change
+
+# Следить за попытками изменения системного времени
+-a always,exit -S adjtimex -S settimeofday -k time_change
+
+# Следить за исполнением файлов в папке /bin (кто что запускает)
+-a always,exit -F arch=b32 -S execve -k dev_bin_exec
