@@ -78,3 +78,6 @@ sync
 cd buildroot-src
 git pull
 
+=======
+# nanopi_neo
+
