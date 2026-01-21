@@ -1,0 +1,9 @@
+config BR2_PACKAGE_PYTHON_CRONITER
+	bool "python-croniter"
+	select BR2_PACKAGE_PYTHON_DATEUTIL # runtime
+	select BR2_PACKAGE_PYTHON_PYTZ # runtime
+	help
+	  croniter provides iteration for datetime object with cron
+	  like format.
+
+	  http://github.com/kiorky/croniter

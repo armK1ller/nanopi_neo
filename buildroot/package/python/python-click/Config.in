@@ -1,0 +1,4 @@
+config BR2_PACKAGE_PYTHON_CLICK
+	bool "python-click"
+	select BR2_PACKAGE_PYTHON_COLORAMA # runtime
+	help

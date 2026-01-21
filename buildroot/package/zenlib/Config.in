@@ -1,0 +1,4 @@
+config BR2_PACKAGE_ZENLIB
+    bool "zenlib"
+    help
+      ZenLib is a C++ utility library used by MediaInfo.

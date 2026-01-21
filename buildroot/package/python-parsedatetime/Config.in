@@ -1,0 +1,6 @@
+config BR2_PACKAGE_PYTHON_PARSEDATETIME
+	bool "python-parsedatetime"
+	help
+	  Parse human-readable date/time text.
+
+	  https://github.com/bear/parsedatetime

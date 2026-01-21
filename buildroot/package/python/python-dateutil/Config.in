@@ -1,0 +1,7 @@
+config BR2_PACKAGE_PYTHON_DATEUTIL
+	bool "python-dateutil"
+	select BR2_PACKAGE_PYTHON_SIX # runtime
+	help
+	  Extensions to the standard Python datetime module.
+
+	  https://github.com/dateutil/dateutil

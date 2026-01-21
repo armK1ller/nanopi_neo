@@ -1,0 +1,14 @@
+menu "External Python packages"
+
+source "$BR2_EXTERNAL_NANOPI_PATH/package/python/Config.in"
+source "$BR2_EXTERNAL_NANOPI_PATH/package/python-rq/Config.in"
+source "$BR2_EXTERNAL_NANOPI_PATH/package/python-parsedatetime/Config.in"
+
+endmenu
+
+menu "Multimedia libraries"
+
+source "$BR2_EXTERNAL_NANOPI_PATH/package/zenlib/Config.in"
+source "$BR2_EXTERNAL_NANOPI_PATH/package/libmediainfo/Config.in"
+
+endmenu

@@ -1,0 +1,81 @@
+diff --git a/arch/arm/boot/dts/sun8i-h3-nanopi-neo.dts b/arch/arm/boot/dts/sun8i-h3-nanopi-neo.dts
+index 4d5e7c1b8c2a..abcdef123456 100644
+--- a/arch/arm/dts/sun8i-h3-nanopi-neo.dts
++++ b/arch/arm/dts/sun8i-h3-nanopi-neo.dts
+@@ -1,22 +1,92 @@
+ // SPDX-License-Identifier: (GPL-2.0+ OR MIT)
+ /dts-v1/;
+-#include "sun8i-h3-nanopi-neo.dtsi"
++#include "sun8i-h3-nanopi.dtsi"
+
+ / {
+-	model = "FriendlyARM NanoPi NEO";
+-	compatible = "friendlyarm,nanopi-neo", "allwinner,sun8i-h3";
++	model = "FriendlyARM NanoPi NEO Core";
++	compatible = "friendlyarm,nanopi-neo-core", "allwinner,sun8i-h3";
+
+ 	aliases {
+ 		ethernet0 = &emac;
+ 	};
++
++	reg_vcc5v0: vcc5v0 {
++		compatible = "regulator-fixed";
++		regulator-name = "vcc5v0";
++		regulator-min-microvolt = <5000000>;
++		regulator-max-microvolt = <5000000>;
++		regulator-always-on;
++		regulator-boot-on;
++	};
+ };
+
++&ehci0 {
++	status = "okay";
++};
++
++&ohci0 {
++	status = "okay";
++};
++
++&ehci1 {
++	status = "okay";
++};
++
++&ohci1 {
++	status = "okay";
++};
++
++&ehci2 {
++	status = "okay";
++};
++
++&ohci2 {
++	status = "okay";
++};
++
++&ehci3 {
++	status = "okay";
++};
++
++&ohci3 {
++	status = "okay";
++};
++
+ &emac {
++	phy-handle = <&int_mii_phy>;
++	phy-mode = "mii";
++	allwinner,leds-active-low;
+ 	status = "okay";
+ };
+
++&usb_otg {
++	dr_mode = "host";
++	status = "okay";
++};
++
++&usbphy {
++	usb0_vbus-supply = <&reg_vcc5v0>;
++	usb1_vbus-supply = <&reg_vcc5v0>;
++	usb2_vbus-supply = <&reg_vcc5v0>;
++	usb3_vbus-supply = <&reg_vcc5v0>;
++	status = "okay";
++};

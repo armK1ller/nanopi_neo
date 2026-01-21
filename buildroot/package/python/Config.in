@@ -1,0 +1,12 @@
+menu "External Python modules"
+
+source "$BR2_EXTERNAL_NANOPI_PATH/package/python/python-click/Config.in"
+source "$BR2_EXTERNAL_NANOPI_PATH/package/python/python-redis/Config.in"
+source "$BR2_EXTERNAL_NANOPI_PATH/package/python/python-croniter/Config.in"
+source "$BR2_EXTERNAL_NANOPI_PATH/package/python/python-dateutil/Config.in"
+source "$BR2_EXTERNAL_NANOPI_PATH/package/python/python-async-timeout/Config.in"
+source "$BR2_EXTERNAL_NANOPI_PATH/package/python/python-colorama/Config.in"
+source "$BR2_EXTERNAL_NANOPI_PATH/package/python/python-pytz/Config.in"
+source "$BR2_EXTERNAL_NANOPI_PATH/package/python/python-six/Config.in"
+
+endmenu

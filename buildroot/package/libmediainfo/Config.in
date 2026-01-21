@@ -1,0 +1,5 @@
+config BR2_PACKAGE_LIBMEDIAINFO
+    bool "libmediainfo"
+    select BR2_PACKAGE_ZENLIB
+    help
+      MediaInfo is a library for reading metadata from media files.

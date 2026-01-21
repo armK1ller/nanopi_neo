@@ -1,0 +1,7 @@
+config BR2_PACKAGE_PYTHON_REDIS
+	bool "python-redis"
+	select BR2_PACKAGE_PYTHON_ASYNC_TIMEOUT # runtime
+	help
+	  Python client for Redis database and key-value store.
+
+	  https://github.com/redis/redis-py

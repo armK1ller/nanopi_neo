@@ -1,0 +1,5 @@
+# md5, sha256 from https://pypi.org/pypi/rq/json
+md5  4462ec2e01235daf029a96a1d841ff8a  rq-2.6.1.tar.gz
+sha256  db5c0d125ac9dbd4438f9a5225ea3e64050542b416fd791d424e2ab5b2853289  rq-2.6.1.tar.gz
+# Locally computed sha256 checksums
+sha256  8460b8ac592189fa38543b09ca6e86e4a996387af8cdf7951b7485ff0328ceae  LICENSE

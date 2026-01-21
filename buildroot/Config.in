@@ -1,1 +1,4 @@
 # External NanoPi NEO Core configuration
+menu "Custom Packages"
+    source "$BR2_EXTERNAL_NANOPI_PATH/package/Config.in"
+endmenu

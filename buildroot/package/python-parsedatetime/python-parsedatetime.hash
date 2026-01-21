@@ -1,0 +1,5 @@
+# md5, sha256 from https://pypi.org/pypi/parsedatetime/json
+md5  fb8918fe699d79a470dcd959b77466d7  parsedatetime-2.6.tar.gz
+sha256  4cb368fbb18a0b7231f4d76119165451c8d2e35951455dfee97c62a87b04d455  parsedatetime-2.6.tar.gz
+# Locally computed sha256 checksums
+sha256  239475e79019a57f1ce58f8a81b9e2ae484c73fd2dc48beca8ade8c3ca0404a9  LICENSE.txt

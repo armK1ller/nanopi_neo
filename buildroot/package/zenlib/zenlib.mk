@@ -1,0 +1,30 @@
+ZENLIB_VERSION = 0.4.41
+ZENLIB_SITE = https://mediaarea.net/download/source/libzen/$(ZENLIB_VERSION)
+ZENLIB_SOURCE = libzen_$(ZENLIB_VERSION).tar.gz
+
+ZENLIB_LICENSE = Zlib
+ZENLIB_LICENSE_FILES = License.txt
+
+ZENLIB_INSTALL_STAGING = YES
+
+ZENLIB_SUBDIR = Project/CMake
+
+ZENLIB_CONF_OPTS = \
+	-DCMAKE_POLICY_VERSION_MINIMUM=3.5 \
+	-DZENLIB_BUILD_SHARED=ON
+	-DBUILD_SHARED_LIBS=ON \
+	-DBUILD_TESTING=OFF \
+	-DBUILD_TESTS=OFF \
+	-DBUILD_EXAMPLES=OFF \
+	-DBUILD_DOC=OFF
+
+$(eval $(cmake-package))
+
+define ZENLIB_FIX_CMAKE_IMPORTS
+	$(SED) 's|"/usr/lib/|"$$(STAGING_DIR)/usr/lib/|g' \
+		$(STAGING_DIR)/usr/lib/cmake/zenlib/ZenLibTargets-*.cmake
+	$(SED) 's|\$$(STAGING_DIR)|$(STAGING_DIR)|g' \
+		$(STAGING_DIR)/usr/lib/cmake/zenlib/ZenLibTargets-*.cmake
+endef
+
+ZENLIB_POST_INSTALL_STAGING_HOOKS += ZENLIB_FIX_CMAKE_IMPORTS
